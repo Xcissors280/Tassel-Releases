@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Tassel 1.30</title>
+      <pubDate>Tue, 01 Dec 2026 14:30:00 -0500</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>1.30</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Tell Tassel how long you worked: add time in an assignment&#x27;s details, or tell a connected AI agent, and it counts in the assignment&#x27;s time and Tassel tag. Search finds pages, files, links and tools inside class modules, and agents can search inside modules by words. Browser time also counts Google Docs made or saved for an assignment. AI agents can read a Google file&#x27;s version history. The Tassel Improvement Program and any circle open to your class or school are offered each time Tassel opens until you answer, and nobody is added to a circle without saying yes. Adding a Google account fills in your school email.</p>]]></description>
+      <enclosure url="https://github.com/Xcissors280/Tassel-Releases/releases/download/v1.30/Tassel-1.30.zip" type="application/octet-stream" sparkle:edSignature="9SjyASqc+QEPf8kyunvueyzmd3TVc1EkLeabI4ybIwbBthyvmRDV4o84PhNqSghgBFs5QNJm+zInBXsr4U92CA==" length="16968661" />
+    </item>
+    <item>
       <title>Tassel 1.29</title>
       <pubDate>Tue, 24 Nov 2026 11:18:01 -0500</pubDate>
       <sparkle:version>50</sparkle:version>
