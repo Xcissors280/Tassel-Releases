@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Tassel 1.34</title>
+      <pubDate>Fri, 04 Dec 2026 16:10:43 -0500</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Click anything to see it in Tassel: files open in Quick Look and links in a small browser, including what you&#x27;re about to turn in, with link wrappers, short links and link files followed for you. Modules open in one window with Previous and Next. Search forgives typos, looks through everything and finds module items. Circles can be limited to one grade at one school. StudentVUE is found from your district&#x27;s website, and signing in to Canvas goes straight to your school&#x27;s sign-in. Dual-enrollment classes show once, and people on Tassel are no longer offered an invitation.</p>]]></description>
+      <enclosure url="https://github.com/Xcissors280/Tassel-Releases/releases/download/v1.34/Tassel-1.34.zip" type="application/octet-stream" sparkle:edSignature="g8MWpwHFrtJ5kFYHPgjv8mK70EnnmaUEg/JVug7qUdwu1sUnrn/LlnWymRxPOkmRtnCld6xnbJFPiUSyCuRvBw==" length="17339553" />
+    </item>
+    <item>
       <title>Tassel 1.33</title>
       <pubDate>Thu, 03 Dec 2026 12:17:04 -0500</pubDate>
       <sparkle:version>54</sparkle:version>
