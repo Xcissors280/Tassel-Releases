@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Tassel 1.35</title>
+      <pubDate>Mon, 07 Dec 2026 01:03:13 -0500</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>1.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Open Tassel at the start of class and the top of To Do is the class you&#x27;re in: time left, your grade, today&#x27;s agenda, that class&#x27;s missing and due work, new announcements, messages and teacher comments, and what&#x27;s next. Tassel catches up the moment it comes forward or your Mac wakes, and the menu bar shows the same. Grades has a grade-over-time chart and a breakdown by category. Wagers have their own tab with clearer cards, and a notification when someone challenges you. Friends and circles are cards, with Add Friend search. Setup shows its progress, has a Back button, and ends with the options that matter.</p>]]></description>
+      <enclosure url="https://github.com/Xcissors280/Tassel-Releases/releases/download/v1.35/Tassel-1.35.zip" type="application/octet-stream" sparkle:edSignature="53FZBDNqcuA0JYy5jRSoT2fFZT3uy4nBK+qkdBGyHxOlU2uk6ImRsBtnIkQbep8F2y/KCCduyfAUkeCyXRXqDw==" length="18287629" />
+    </item>
+    <item>
       <title>Tassel 1.34</title>
       <pubDate>Fri, 04 Dec 2026 16:10:43 -0500</pubDate>
       <sparkle:version>55</sparkle:version>
