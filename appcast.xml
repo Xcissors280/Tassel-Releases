@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Tassel 1.38</title>
+      <pubDate>Tue, 15 Dec 2026 01:53:05 -0500</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>1.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Tassel in a Browser: open tassel.atserver.us/app and paste the key from Settings &gt; General to use To Do, Calendar, Activity and your classes from any browser while Tassel is open on this Mac.</p>]]></description>
+      <enclosure url="https://github.com/Xcissors280/Tassel-Releases/releases/download/v1.38/Tassel-1.38.zip" type="application/octet-stream" sparkle:edSignature="CoT8QgzdPISSjOfhj57GmlpOYf5D8NjE4Jp0Rk9UOqf/hECz4wxzG0Ntt5Hfa4gu4QEDswxg91OhKWDpDGZIBg==" length="18878509" />
+    </item>
+    <item>
       <title>Tassel 1.37</title>
       <pubDate>Tue, 15 Dec 2026 01:10:33 -0500</pubDate>
       <sparkle:version>58</sparkle:version>
