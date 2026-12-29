@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Tassel 1.40</title>
+      <pubDate>Tue, 29 Dec 2026 03:19:10 -0500</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Late work that&#x27;s about to stop being accepted comes first, with a last-chance alert. Homework that&#x27;s only written in a class agenda or announcement becomes a to-do. Checklists on assignments. Practice quizzes and peer reviews are listed. Faster, more capable tools for AI agents.</p>]]></description>
+      <enclosure url="https://github.com/Xcissors280/Tassel-Releases/releases/download/v1.40/Tassel-1.40.zip" type="application/octet-stream" sparkle:edSignature="wSrirKBnqj92O54uEQO1wnXzFGetkI1O/5y31AOmyzaB+DrRLqltxzUp/I3s1ZIPOPYOpiupJcZQyq9m/5M/AA==" length="19609745" />
+    </item>
+    <item>
       <title>Tassel 1.39</title>
       <pubDate>Tue, 29 Dec 2026 00:00:26 -0500</pubDate>
       <sparkle:version>60</sparkle:version>
