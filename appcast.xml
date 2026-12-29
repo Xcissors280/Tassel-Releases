@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Tassel 1.41</title>
+      <pubDate>Tue, 29 Dec 2026 03:50:01 -0500</pubDate>
+      <sparkle:version>62</sparkle:version>
+      <sparkle:shortVersionString>1.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Today&#x27;s Plan: what to work on each day, made every morning. Reminders lists can show with your to-dos. Big assignments can be prepared ahead with a Google Doc, outline and steps (off until you turn it on in Settings, AI). Connect Tassel to T3 Code.</p>]]></description>
+      <enclosure url="https://github.com/Xcissors280/Tassel-Releases/releases/download/v1.41/Tassel-1.41.zip" type="application/octet-stream" sparkle:edSignature="w5TZChQTe9XguBaXR0ugfI/O6FLAjdqzQTWn6BaJjlnMFGfHkTEPOmL1rVWjs3gk4GoZIsQ/WUSa4TAxdyJPAw==" length="19980547" />
+    </item>
+    <item>
       <title>Tassel 1.40</title>
       <pubDate>Tue, 29 Dec 2026 03:19:10 -0500</pubDate>
       <sparkle:version>61</sparkle:version>
