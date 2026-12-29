@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- items -->
     <item>
+      <title>Tassel 1.39</title>
+      <pubDate>Tue, 29 Dec 2026 00:00:26 -0500</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>1.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Sync Between Macs now goes through your Helvent account: sign in to Helvent in Settings → Accounts to keep your Canvas, StudentVUE and Google sign-ins, edits and settings the same on every Mac. Signing in also links Tassel in a Browser. Writing help leaves out reassuring filler lines.</p>]]></description>
+      <enclosure url="https://github.com/Xcissors280/Tassel-Releases/releases/download/v1.39/Tassel-1.39.zip" type="application/octet-stream" sparkle:edSignature="VXexXrt17UjEpWGJkPoSEWtWbdBtoPOQULf7RBOUmV5RNf4XTmIIOyDst6/oSenTlJUSehnwEWlTDoqQxOvMDg==" length="19229884" />
+    </item>
+    <item>
       <title>Tassel 1.38</title>
       <pubDate>Tue, 15 Dec 2026 01:53:05 -0500</pubDate>
       <sparkle:version>59</sparkle:version>
